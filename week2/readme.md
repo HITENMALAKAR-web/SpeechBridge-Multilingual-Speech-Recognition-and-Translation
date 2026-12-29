@@ -24,7 +24,7 @@ pretrained IndicConformer for Indian languages.
 
 ## Assignment
 
-[Week 2 Assignment Notebook](Week_2_Assignment.ipynb)
+[Week 2 Assignment Notebook](https://github.com/HITENMALAKAR-web/SpeechBridge-Multilingual-Speech-Recognition-and-Translation/blob/main/week2/Week_2_Assignment.ipynb)
 
 Complete all the TODO sections in the notebook and answer
 the conceptual questions provided at the end.
