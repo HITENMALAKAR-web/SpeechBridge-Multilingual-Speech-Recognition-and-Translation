@@ -18,5 +18,5 @@ processing required to understand speech recognition models.
 
 ## Study Material
 
-[Week 1 Study Material — Notion] [(https://app.notion.com/p/Week-1-b991ceb41d4082f297c3010cefb3e007?source=copy_link)]
+[Week 1 Study Material — Notion](https://app.notion.com/p/Week-1-b991ceb41d4082f297c3010cefb3e007?source=copy_link)
 
