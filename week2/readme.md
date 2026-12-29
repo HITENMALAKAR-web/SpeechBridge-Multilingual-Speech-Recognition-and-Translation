@@ -20,7 +20,7 @@ pretrained IndicConformer for Indian languages.
 
 ## Study Material
 
-[Week 2 Study Material — Notion](PASTE_WEEK_2_NOTION_URL_HERE)
+[Week 2 Study Material — Notion](https://app.notion.com/p/week-2-4371ceb41d4080618b03ff7e21f6bde0?source=copy_link)
 
 ## Assignment
 
