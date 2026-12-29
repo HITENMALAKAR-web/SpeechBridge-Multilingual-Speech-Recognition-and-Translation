@@ -36,4 +36,4 @@ Run the notebook on Kaggle or Google Colab with GPU enabled.
 Save your completed notebook in your own submission folder
 and open a pull request.
 
-Refer to the [submission guidelines](../submissions/README.md).
+Refer to the [submission guidelines](https://github.com/HITENMALAKAR-web/SpeechBridge-Multilingual-Speech-Recognition-and-Translation/blob/main/submission/readme.md)
